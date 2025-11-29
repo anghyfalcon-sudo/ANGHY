@@ -1,0 +1,332 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Body */
+body {
+  background: #f9faff;
+  color: #1a1a1a;
+  line-height: 1.6;
+  font-size: 16px;
+  min-height: 100vh;
+}
+
+/* Navegación */
+.navbar {
+  background-color: #003d99;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  user-select: none;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 15px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  background-color: #0055cc;
+  color: #e0eaff;
+  box-shadow: 0 0 8px #0055cc;
+}
+
+/* Header Hero principal */
+.hero {
+  background: linear-gradient(135deg, #004080, #0073e6);
+  color: white;
+  text-align: center;
+  padding: 100px 20px 80px;
+  user-select: none;
+  box-shadow: inset 0 -10px 20px -10px rgba(0,0,0,0.4);
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.4);
+}
+
+.hero h2 {
+  font-weight: 500;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Header hero pequeño para módulos */
+.hero.mini {
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #003d99, #0055cc);
+  color: white;
+  text-align: center;
+  box-shadow: inset 0 -10px 15px -10px rgba(0,0,0,0.5);
+}
+
+/* Sección común */
+.section {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 0 15px;
+}
+
+.section h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #003d99;
+  text-align: center;
+}
+
+/* Párrafos */
+.section p {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 25px;
+  text-align: justify;
+}
+
+/* Listas */
+.section ul {
+  list-style-type: disc;
+  padding-left: 25px;
+  margin-bottom: 25px;
+  color: #444;
+}
+
+.section ul li {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+/* Tarjetas timeline (Historia) */
+.timeline {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.tl-item {
+  background: white;
+  padding: 25px 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  max-width: 280px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.tl-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.tl-item h3 {
+  margin-bottom: 12px;
+  color: #003d99;
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+
+/* Tarjetas (Sistema y consejos) */
+.cards,
+.mod-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.card {
+  background: #9e9dd3;
+  padding: 20px 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+  transform: translateY(-6px);
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  color: #004080;
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+/* Modulos (links) */
+.mod {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #004080;
+  color: white;
+  padding: 30px 20px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1.2rem;
+  text-align: center;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.35s ease, box-shadow 0.35s ease;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  user-select: none;
+}
+
+.mod span {
+  margin-top: 12px;
+  font-weight: 400;
+  font-size: 1rem;
+}
+
+.mod:hover,
+.mod:focus {
+  background-color: #0055cc;
+  box-shadow: 0 10px 25px rgba(0, 85, 204, 0.7);
+  outline: none;
+  text-decoration: none;
+}
+
+/* Botón volver */
+.volver {
+  display: inline-block;
+  margin-top: 30px;
+  background: #003d99;
+  padding: 12px 25px;
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  user-select: none;
+}
+
+.volver:hover,
+.volver:focus {
+  background: #0055cc;
+  outline: none;
+  box-shadow: 0 0 10px #0055cc;
+}
+
+/* Sección Consejo */
+.section.consejo {
+  text-align: center;
+}
+
+.section.consejo button {
+  background-color: #004080;
+  color: white;
+  font-size: 1.1rem;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 64, 128, 0.4);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  user-select: none;
+}
+
+.section.consejo button:hover,
+.section.consejo button:focus {
+  background-color: #0066ff;
+  box-shadow: 0 8px 30px rgba(0, 102, 255, 0.7);
+  outline: none;
+}
+
+.section.consejo p#mensaje {
+  margin-top: 25px;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #003d99;
+  min-height: 48px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+  .hero h2 {
+    font-size: 1.4rem;
+  }
+  .nav-links {
+    gap: 12px;
+  }
+  .cards, .mod-grid {
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  }
+}
+.timeline {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.tl-item {
+  background: #9e9dd3;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  padding: 25px 20px;
+  max-width: 280px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.tl-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.tl-item h3 {
+  font-size: 1.6rem;
+  color: #003d99;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.tl-item p {
+  font-size: 1.1rem;
+  color: #444;
+  line-height: 1.5;
+}
